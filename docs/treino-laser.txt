@@ -1,0 +1,839 @@
+=====================================================================
+                         PROTOCOLO LASER
+     Treino diário de peso corporal — fisiculturismo natural,
+                  estética e longevidade
+                     Versão 1.0 — dez/2026
+=====================================================================
+
+AMBIENTE: CHÃO + PAREDE. NADA MAIS.
+Sem barra, sem porta, sem toalha, sem elástico, sem cadeira, sem peso.
+
+
+=====================================================================
+0. AS 10 REGRAS  (se ler só isto, já dá para treinar)
+=====================================================================
+
+ 1. Existem 3 sessões: A, B e C. Você faz sempre a PRÓXIMA da fila:
+    A → B → C → A → B → C ...  Não existe "dia da semana".
+
+ 2. Faltou 1 dia, 5 dias, 3 semanas? Continue da próxima sessão da
+    fila. Nada se perde, nada precisa ser compensado.
+
+ 3. Toda sessão treina o corpo inteiro: aquecimento de 2 min,
+    8 exercícios em 4 pares, "Faísca" (coração, 3–4 min) e
+    "Selo" (mobilidade + equilíbrio, 2 min).
+
+ 4. Tempo: ~30–35 min (Completa), ~13 min (Expressa), ~5 min (Mínima).
+    Todas contam e avançam a fila.
+
+ 5. Cada exercício tem uma ESCADA de níveis, do mais fácil ao mais
+    difícil. Você sobe de nível quando dominar o atual.
+
+ 6. Alvo padrão: 8 a 20 repetições. Fez 20 em TODAS as séries com
+    técnica limpa → na próxima vez, sobe 1 nível.
+
+ 7. Pare cada série quando sobrarem 1–2 repetições boas ("RIR 1–2").
+    A ÚLTIMA série de cada exercício pode ir até a falha técnica
+    (o ponto em que a próxima rep sairia com técnica ruim).
+
+ 8. Cadência: desce em 2–3 s → pausa de 1 s embaixo (músculo
+    alongado, sem relaxar) → sobe firme.
+
+ 9. Dor ARTICULAR (não a queimação muscular) acima de 3 de 10
+    → desça 1 nível naquele exercício.
+
+10. Fora do treino: 7–10 mil passos por dia, proteína ~1,6 g por kg
+    de peso por dia, sono de 7 h ou mais. É metade do resultado.
+
+
+=====================================================================
+1. POR QUE ESTE DESENHO  (o que a ciência mostra)
+=====================================================================
+
+PESO CORPORAL CONSTRÓI MÚSCULO DE VERDADE
+- Flexões geraram ganho de peitoral e tríceps igual ao de supino com
+  40% da carga máxima (Kikuchi & Nakazato 2017).
+- Cargas leves e pesadas produzem hipertrofia semelhante, desde que a
+  série chegue perto da falha (Schoenfeld 2017). A carga pesada vence
+  só em força máxima.
+  → Por isso este protocolo usa ESCADAS de dificuldade (alavanca,
+    um lado só, pausas) e séries levadas perto da falha.
+
+QUÃO PERTO DA FALHA
+- Quanto mais perto da falha, mais hipertrofia, com efeito modesto
+  (Robinson 2024, 55 estudos).
+- Parar com 1–2 reps sobrando rende hipertrofia muito parecida com ir
+  à falha (Refalo 2024) e gera menos fadiga. Para treino DIÁRIO,
+  é o ponto ideal.
+
+VOLUME E FREQUÊNCIA
+- Mais séries semanais = mais músculo, com retornos decrescentes
+  (Pelland 2024, 67 estudos).
+- Com o mesmo volume semanal, a frequência quase não muda a
+  hipertrofia; para FORÇA, treinar mais vezes ajuda (Pelland 2024).
+  → Treino diário, curto, com poucas séries por músculo por dia.
+  → Faltar dias reduz um pouco o volume, mas a curva é achatada:
+    5 sessões por semana entregam quase tudo que 7 entregam.
+
+PAUSAS NÃO DESTROEM O RESULTADO
+- Quem parou 3 semanas a cada 6 de treino terminou 6 meses com a
+  mesma hipertrofia de quem treinou sem parar (Ogasawara 2013).
+  Ao voltar, o músculo responde mais rápido ("memória muscular").
+
+TREINAR O MÚSCULO ALONGADO
+- Trabalhar a parte funda do movimento (músculo alongado) tende a
+  gerar igual ou mais hipertrofia: quadríceps (Pedrosa 2022),
+  posterior de coxa (Maeo 2021), tríceps com braço acima da cabeça
+  (Maeo 2023), panturrilha (Kassiano 2023); meta-análise de
+  Wolf 2023. Em pessoas treinadas o efeito parece "empatar" com
+  amplitude total (Wolf 2025) — nunca é pior.
+- Isometria em posição alongada gera mais hipertrofia que em
+  posição encurtada (Oranchuk 2019).
+  → Pausa embaixo em tudo + exercícios como sissy squat, stiff
+    unilateral, panturrilha inclinada e elevação lateral na parede.
+
+DESCANSO
+- Descansar mais de 60 s entre séries do mesmo músculo dá pequena
+  vantagem; acima de 90 s não acrescenta (Singer 2024).
+  → Exercícios em PARES de regiões diferentes: um músculo descansa
+    enquanto o outro trabalha. Sessão curta sem perder resultado.
+
+LONGEVIDADE
+- Exercícios de força 30–60 min por semana: 10–20% menos mortalidade
+  por todas as causas, doença cardiovascular e câncer (Momma 2022).
+- Aptidão cardiorrespiratória: quanto maior, menor a mortalidade,
+  sem teto de benefício observado (Mandsager 2018, 122 mil pessoas).
+- 3–4 "rajadas" de ~1 min de esforço vigoroso no dia a dia:
+  ~40% menos mortalidade (Stamatakis 2022, observacional).
+- Poucos sprints curtos já melhoram o VO2máx (Vollaard 2017).
+- Equilíbrio numa perna por 10 s (Araujo 2022), sentar e levantar do
+  chão sem apoio (Brito 2012), número de flexões (Yang 2019) e força
+  de preensão (Leong 2015) são marcadores fortes de sobrevida.
+  Este protocolo treina e mede todos eles.
+- Exercícios de equilíbrio e funcionais reduzem quedas em ~24%
+  (Sherrington 2019, Cochrane).
+
+HONESTIDADE
+- Nenhum treino torna alguém imortal. O que existe de mais forte na
+  ciência, fora da medicina, é a combinação: força + condicionamento
+  cardiorrespiratório + equilíbrio + movimento diário + sono + dieta.
+  O resto é genética e sorte.
+- Quase todos os dados de longevidade são observacionais (mostram
+  associação, não prova de causa).
+- No estudo de Momma 2022 o benefício de mortalidade foi máximo em
+  30–60 min/semana de força e ficou incerto acima de ~2 h/semana
+  (dados de questionário, com fatores de confusão). Este protocolo
+  tem ~20 min/dia de força; se quiser ficar dentro dessa faixa,
+  use a versão Expressa em parte dos dias.
+- O ponto fraco de treinar SEM barra é a puxada (costas e bíceps).
+  Aqui ele é resolvido com viúva-negra, exercícios na parede e
+  autorresistência — funciona, mas é a área onde equipamento
+  faria mais diferença (ver seção 11, opcional).
+- Ganho muscular natural é rápido no 1º ano e desacelera depois.
+  "Melhorar indefinidamente" é verdade para saúde, técnica, controle
+  e composição corporal; o tamanho chega a um platô genético.
+
+
+=====================================================================
+2. ESTRUTURA DE UMA SESSÃO
+=====================================================================
+
+  [Aquecimento]  2 min
+  [Bloco 1]      par de exercícios — 3 séries cada (2 na Fase 1)
+  [Bloco 2]      par de exercícios — 3 séries cada (2 na Fase 1)
+  [Bloco 3]      par de exercícios — 2 séries cada
+  [Bloco 4]      par de exercícios — 2 séries cada
+  [Faísca]       3–4 min de condicionamento
+  [Selo]         2 min de mobilidade e equilíbrio
+
+COMO FAZER UM PAR (superset alternado)
+  Exercício 1 → descansa 30–45 s → Exercício 2 → descansa 30–45 s
+  → volta ao Exercício 1 ... até completar as séries do bloco.
+  Assim cada músculo descansa ~90 s sem você ficar parado.
+  Pernas pesadas (pistol, búlgaro): pode descansar até 60–90 s.
+
+FASES
+  FASE 1 — ADAPTAÇÃO (primeiras 12 sessões)
+    2 séries em todos os blocos. RIR 2–3. Foco em técnica.
+    Escolha níveis em que você faz 12–15 reps.
+    Faísca a 6–7 de 10 de esforço.
+  FASE 2 — ESCULTURA (da 13ª sessão em diante, para sempre)
+    3 séries nos blocos 1 e 2, 2 séries nos blocos 3 e 4.
+    RIR 1–2; última série de cada exercício até a falha técnica.
+
+
+=====================================================================
+3. AS 3 SESSÕES
+=====================================================================
+
+SESSÃO A — "BASE"
+---------------------------------------------------------------------
+Bloco  Exercício                              Séries  Alvo
+  1    1A Agachamento (escada pistol)          3     8–20
+       2A Viúva-negra fechada (dorsal)         3     8–20
+  2    3A Flexão (peito)                       3     8–20
+       4A Ponte de glúteo                      3     8–20
+  3    5A Elevação lateral na parede           2     8–20 por lado
+       6A Rosca com a perna (bíceps)           2     8–12 lentas
+  4    7A Anti-extensão (dead bug → canoa)     2     ver escada
+       8A Panturrilha inclinada na parede      2     10–25
+Faísca A: SPRINT  |  Selo
+---------------------------------------------------------------------
+
+SESSÃO B — "FORÇA"
+---------------------------------------------------------------------
+Bloco  Exercício                              Séries  Alvo
+  1    1B Afundo (escada búlgaro)              3     8–20 por lado
+       2B Remada contra a perna                3     8–12 por lado
+  2    3B Pike → parada de mão (ombros)        3     8–20 / 3–10
+       4B Stiff unilateral (posterior)         3     8–20 por lado
+  3    5B Deltoide posterior na parede         2     8–20
+       6B Pegada + pescoço                     2     ver escada
+  4    7B Prancha lateral                      2     ver escada
+       8B Sóleo + tibial                       2     10–25 / 15–30
+Faísca B: SALTOS  |  Selo
+---------------------------------------------------------------------
+
+SESSÃO C — "ALONGADO"
+---------------------------------------------------------------------
+Bloco  Exercício                              Séries  Alvo
+  1    1C Sissy / nórdico reverso (quadríceps) 3     8–20
+       2C Costas altas (Y-T-W → viúva aberta)  3     8–20
+  2    3C Flexão fechada / tríceps             3     8–20
+       4C Ponte de isquiotibiais               3     8–20
+  3    5C Elevação lateral na parede           2     8–20 por lado
+          (mesmo exercício e nível do 5A)
+       6C Rosca martelo com a perna            2     8–12 lentas
+  4    7C Tanquinho (abdominal)                2     ver escada
+       8C Panturrilha inclinada + tibial       2     10–25 / 15–30
+          (panturrilha no mesmo nível do 8A)
+Faísca C: 4 MINUTOS  |  Selo
+---------------------------------------------------------------------
+
+
+=====================================================================
+4. AQUECIMENTO  (2 min — só para "ligar")
+=====================================================================
+  1. 30 s de polichinelo ou marcha rápida no lugar
+  2. 10 círculos de braço (5 para frente, 5 para trás)
+  3. 8 agachamentos livres lentos, descendo fundo
+  4. 5 gato-camelo (de quatro apoios: arredonda e arqueia a coluna)
+  5. Antes da 1ª série dos blocos 1 e 2: 5 reps fáceis do NÍVEL
+     ANTERIOR do exercício (série de aproximação)
+
+
+=====================================================================
+5. BIBLIOTECA DE EXERCÍCIOS E ESCADAS
+=====================================================================
+Notação: N1, N2... = níveis da escada. "por lado" = conte as reps de
+cada lado separadamente. Superfície macia para joelhos quando
+ajoelhar (tapete, colchonete ou cama).
+
+---------------------------------------------------------------------
+SLOT 1 — JOELHO (quadríceps, glúteos)
+---------------------------------------------------------------------
+
+1A  AGACHAMENTO — ESCADA PISTOL
+  Músculos: quadríceps, glúteos, adutores.
+  Como: pés na largura dos ombros, pontas levemente para fora. Desça
+  sentando entre os calcanhares, joelhos seguindo a direção dos pés,
+  calcanhares no chão. Pausa de 1 s embaixo sem relaxar. Suba
+  empurrando o chão.
+  Erros: joelhos caindo para dentro; calcanhar saindo do chão;
+  descer rápido demais.
+  N1  Agachamento segurando a parede (apoio leve das mãos)
+  N2  Agachamento livre profundo (coxa abaixo da linha do joelho)
+  N3  Agachamento livre com pausa de 3 s embaixo
+  N4  Agachamento cossaco: peso numa perna, a outra estica ao lado;
+      alterna — por lado
+  N5  Agachamento patinador: numa perna, a outra dobrada para trás;
+      desce até o joelho de trás tocar o chão de leve — por lado
+  N6  Pistol com uma mão na parede — por lado
+  N7  Pistol livre — por lado
+  Topo da escada: pausa de 3 s → descida de 5 s → 1,5 rep
+  (ver seção 6).
+
+1B  AFUNDO — ESCADA BÚLGARO
+  Músculos: quadríceps, glúteo máximo (bem alongado), adutores.
+  Como: passo largo, tronco levemente inclinado à frente. Desça até
+  o joelho de trás quase tocar o chão. O joelho da frente pode passar
+  da ponta do pé (normal e seguro em joelhos saudáveis; treina mais o
+  quadríceps). Empurre com o pé da frente.
+  N1  Afundo parado com uma mão na parede — por lado
+  N2  Afundo parado livre — por lado
+  N3  Afundo reverso (passo para trás e volta) — por lado
+  N4  Afundo parado com pausa de 3 s embaixo — por lado
+  N5  Búlgaro na parede: de costas para a parede, peito do pé de trás
+      apoiado nela (na altura do joelho) — por lado
+  N6  Búlgaro na parede com pausa de 3 s + 1,5 rep — por lado
+
+1C  SISSY / NÓRDICO REVERSO — QUADRÍCEPS ALONGADO
+  Músculos: quadríceps, sobretudo o reto femoral (cruza o quadril e
+  cresce mais quando treinado alongado).
+  N1  Nórdico reverso parcial: ajoelhado, corpo reto dos joelhos à
+      cabeça, incline para trás 20–30° e volte
+  N2  Sissy squat com mão na parede: na ponta dos pés, joelhos vão
+      para frente e para baixo, quadril fica estendido (corpo reto dos
+      joelhos à cabeça); desça até onde controla
+  N3  Nórdico reverso profundo (inclina até ~60°)
+  N4  Sissy squat completo com pausa de 2 s embaixo
+  N5  Nórdico reverso completo com braços estendidos acima da cabeça
+      (mais alavanca)
+  Cuidado: comece leve. Joelho dolorido → fique mais tempo em N1–N2.
+
+---------------------------------------------------------------------
+SLOT 2 — PUXAR (dorsal, costas, bíceps)  — substitui a barra fixa
+---------------------------------------------------------------------
+
+2A  VIÚVA-NEGRA FECHADA  (dorsal, "costas em V")
+  Músculos: dorsal, redondo maior, deltoide posterior, romboides.
+  Como: deitado de costas, joelhos dobrados, cotovelos dobrados a 90°
+  JUNTO ao corpo, antebraços apontando para o teto. Empurre os
+  COTOVELOS contra o chão: a parte de cima do tronco sobe, as
+  escápulas se juntam e descem. Segure 1 s no topo. Desça em 3 s.
+  Sensação: "rasgar o chão para baixo com os cotovelos".
+  N1  Joelhos dobrados
+  N2  Pernas estendidas
+  N3  Pernas estendidas + pausa de 3 s no topo
+  N4  Unilateral assistida: um cotovelo faz ~80% da força, o outro só
+      ajuda — por lado
+  N5  Unilateral: o outro braço cruzado sobre o peito — por lado
+
+2B  REMADA CONTRA A PERNA  (autorresistida)
+  Músculos: dorsal, costas médias, bíceps.
+  Ideia: sua perna é a "máquina". Ela é muito mais forte que o braço,
+  então a resistência pode ser alta.
+  Como: sentado no chão, tronco ereto. Dobre um joelho e segure atrás
+  da coxa, perto do joelho, com a mão do mesmo lado. A perna tenta se
+  afastar do peito (força de glúteo); o braço rema o cotovelo para
+  trás, junto ao corpo, vencendo a perna em ~3 s. Na volta, a perna
+  vence o braço devagar em ~3 s, com o braço resistindo o tempo
+  todo (essa fase também constrói músculo). — por lado
+  Alvo: 8–12 reps lentas por lado. Sobe de nível ao fazer 12 em todas.
+  N1  Esforço 6 de 10
+  N2  Esforço 7 de 10
+  N3  Esforço 8 de 10
+  N4  Esforço 8 de 10 + 3 s de contração com o cotovelo atrás
+  N5  Esforço 9 de 10 + volta em 5 s
+  Nota: resistência manual aplicada por parceiro gerou ganhos
+  semelhantes a pesos (Dorgo 2009). A autoaplicada é menos estudada.
+  O segredo é INTENÇÃO real de força em todas as reps.
+
+2C  COSTAS ALTAS — ESCADA Y-T-W → VIÚVA ABERTA
+  Músculos: trapézio médio e inferior, romboides, deltoide posterior
+  (postura e "costas 3D").
+  N1  Y-T-W de bruços: testa apoiada; braços sobem em Y (polegares
+      para cima), depois em T, depois em W, 2 s no alto. Cada letra
+      conta 1 rep (alvo 8–20 alternando Y, T, W)
+  N2  Viúva-negra aberta: igual 2A, mas cotovelos afastados do corpo
+      a ~60–80° ("T baixo"), joelhos dobrados
+  N3  Viúva aberta com pernas estendidas
+  N4  Viúva aberta + pausa de 3 s no topo
+  N5  Viúva aberta unilateral assistida — por lado
+
+---------------------------------------------------------------------
+SLOT 3 — EMPURRAR (peito, ombros, tríceps)
+---------------------------------------------------------------------
+
+3A  FLEXÃO — ESCADA PEITO
+  Músculos: peitoral, tríceps, deltoide anterior, serrátil.
+  Como: mãos um pouco mais largas que os ombros, cotovelos a ~45° do
+  tronco (formato de seta, não de T), corpo em prancha (glúteo e
+  abdômen firmes). Desça até o peito ficar a 2–3 cm do chão. Pausa de
+  1 s. Suba empurrando o chão para longe.
+  N1  Flexão na parede (quanto mais longe os pés, mais difícil)
+  N2  Flexão com joelhos no chão
+  N3  Flexão padrão
+  N4  Flexão com pausa de 2 s embaixo
+  N5  Flexão arqueiro: um braço dobra, o outro estica ao lado
+      — por lado
+  N6  Flexão pseudo-planche: mãos na altura da cintura, dedos para
+      fora, ombros projetados à frente das mãos
+  N7  Flexão de um braço (pernas bem abertas) — por lado
+
+3B  PIKE → PARADA DE MÃO — ESCADA OMBRO
+  Músculos: deltoides anterior e lateral, tríceps, trapézio superior.
+  Como: mãos no chão na largura dos ombros, quadril alto (corpo em V
+  invertido). Desça o topo da cabeça até um ponto ~15 cm À FRENTE das
+  mãos (triângulo cabeça–mãos), cotovelos a ~45°. Empurre de volta.
+  N1  Pike com pés longe das mãos                       (8–20)
+  N2  Pike com pés perto das mãos (tronco mais vertical) (8–20)
+  N3  Pike com pés na parede: de costas para ela, mãos no chão, suba
+      os pés na parede até o quadril ficar a 90° (corpo em L) (8–20)
+  N4  Parada de mão na parede, só a descida (3–5 s), saia da posição
+      depois de cada rep                                (3–10)
+  N5  Flexão em parada de mão na parede, meia amplitude  (3–10)
+  N6  Flexão em parada de mão na parede, cabeça toca o chão (3–10)
+  Em N4–N6 a faixa é 3–10: sobe ao fazer 10 em todas as séries.
+  Cuidado: pressão alta, glaucoma, problemas de retina, labirintite
+  ou de coluna cervical → fale com seu médico antes das posições de
+  cabeça para baixo (N3 em diante). Na dúvida, fique no N2.
+
+3C  FLEXÃO FECHADA / TRÍCEPS
+  Músculos: tríceps (a cabeça longa cresce mais com o braço à frente
+  ou acima da cabeça), peitoral, deltoide anterior.
+  N1  Extensão de tríceps na parede: antebraços apoiados na parede,
+      cotovelos na altura da testa, corpo inclinado; empurre até
+      esticar os braços
+  N2  Flexão diamante de joelhos (mãos juntas formando um losango)
+  N3  Flexão fechada: mãos na largura dos ombros, cotovelos colados
+      ao corpo
+  N4  Flexão diamante
+  N5  Esfinge de joelhos: prancha sobre os antebraços (joelhos no
+      chão); empurre até apoiar só nas mãos, estendendo os cotovelos;
+      volte devagar
+  N6  Esfinge completa (pés no chão)
+
+---------------------------------------------------------------------
+SLOT 4 — QUADRIL (glúteos, posterior de coxa)
+---------------------------------------------------------------------
+
+4A  PONTE DE GLÚTEO — ESCADA UNILATERAL
+  Músculos: glúteo máximo, posterior de coxa.
+  Como: deitado de costas, joelhos dobrados, pés perto do quadril.
+  Encaixe a pelve (lombar encostada no chão) e suba o quadril
+  apertando o glúteo até o corpo ficar reto dos ombros aos joelhos.
+  2 s no topo. Desça em 2 s.
+  N1  Ponte bilateral
+  N2  Ponte bilateral com pés juntos + pausa de 3 s no topo
+  N3  Ponte unilateral (a outra perna estendida no ar) — por lado
+  N4  Ponte unilateral com pausa de 3 s no topo — por lado
+  N5  Ponte unilateral com 1,5 rep — por lado
+
+4B  STIFF UNILATERAL — POSTERIOR ALONGADO
+  Músculos: posterior de coxa, glúteo máximo, eretores da coluna.
+  Bônus: equilíbrio.
+  Como: em pé numa perna, joelho levemente dobrado e FIXO nesse
+  ângulo. Leve o quadril para trás (dobradiça) com as costas retas;
+  o tronco desce e a perna livre sobe atrás. Desça em 3 s até sentir
+  o posterior alongar forte. Suba apertando o glúteo.
+  N1  "Bom-dia" com as duas pernas (mãos cruzadas no peito), descida
+      de 3 s
+  N2  Stiff unilateral com a ponta dos dedos na parede — por lado
+  N3  Stiff unilateral livre, descida de 3 s — por lado
+  N4  Stiff unilateral com braços estendidos à frente (mais alavanca)
+      + pausa de 2 s embaixo — por lado
+  N5  N4 + 1,5 rep — por lado
+
+4C  PONTE DE ISQUIOTIBIAIS — ESCADA PERNA ESTENDIDA
+  Músculos: posterior de coxa (as duas funções: dobrar o joelho e
+  estender o quadril), glúteos.
+  N1  Ponte com calcanhares longe do quadril (joelhos quase
+      estendidos), apoio só nos calcanhares
+  N2  Caminhada de calcanhar: suba na ponte, dê 3–4 passinhos com os
+      calcanhares para longe e volte sem baixar o quadril
+      (ida e volta = 1 rep)
+  N3  Ponte de perna estendida bilateral: pernas quase retas, só os
+      calcanhares no chão, suba o quadril
+  N4  Ponte de perna estendida unilateral — por lado
+  N5  N4 + pausa de 3 s no topo — por lado
+  Cãibra no posterior é comum nas primeiras semanas: volte 1 nível
+  e ela some com a adaptação.
+
+---------------------------------------------------------------------
+SLOT 5 — OMBROS (deltoide lateral e posterior → "ombro 3D" e "V")
+---------------------------------------------------------------------
+Distâncias medidas em "pés": 1 pé = o comprimento do seu pé.
+
+5A / 5C  ELEVAÇÃO LATERAL NA PAREDE  (deltoide lateral)
+  Como: fique de lado para a parede. O braço do lado da parede fica
+  junto ao corpo, cotovelo dobrado a 90°, a parte de FORA do cotovelo
+  encostada na parede. Afaste os pés da parede. Deixe o corpo, reto
+  como uma prancha, inclinar até a parede: o braço fica prensado
+  junto ao corpo (deltoide alongado). Empurre a parede com a lateral
+  do cotovelo, abrindo o braço, até o corpo voltar à vertical.
+  Desça em 3 s.
+  Por que funciona: a carga é máxima com o braço junto ao corpo
+  (posição alongada) e o peso do corpo é a resistência.
+  N1  Pés a 1 pé da parede — por lado
+  N2  Pés a 2 pés — por lado
+  N3  Pés a 3 pés — por lado
+  N4  Pés a 3 pés + pausa de 2 s com o braço prensado — por lado
+  N5  Pés a 4 pés + 1,5 rep — por lado
+  5C usa o mesmo nível do 5A (progride em qualquer das duas sessões).
+
+5B  DELTOIDE POSTERIOR NA PAREDE  ("viúva em pé")
+  Como: de costas para a parede, pés afastados dela. Braços abertos
+  em T, cotovelos dobrados a 90° na altura dos ombros. Incline o
+  corpo para trás, reto, até os cotovelos tocarem a parede. Empurre a
+  parede com os cotovelos (escápulas se juntam) até voltar à
+  vertical. Desça em 3 s.
+  N1  Pés a 1 pé da parede
+  N2  Pés a 2 pés
+  N3  Pés a 3 pés
+  N4  Pés a 3 pés + pausa de 3 s com os cotovelos na parede
+  N5  Unilateral (um cotovelo só), pés a 2 pés — por lado
+
+---------------------------------------------------------------------
+SLOT 6 — BRAÇOS E DETALHES
+---------------------------------------------------------------------
+
+6A  ROSCA COM A PERNA  (bíceps)
+  Como: em pé numa perna, com as costas apoiadas na parede. Mãos
+  entrelaçadas por baixo da coxa da outra perna, perto do joelho,
+  palmas para cima, braços quase estendidos (a perna "pendurada").
+  Faça a rosca trazendo o joelho em direção ao peito SÓ com a força
+  dos braços. Desça em 3 s. Troque a perna de apoio a cada série.
+  Alvo: 8–12 reps com 3 s subindo e 3 s descendo.
+  N1  Perna relaxada (só o peso dela)
+  N2  A perna empurra para baixo com força 5 de 10
+  N3  Força 7 de 10
+  N4  Força 8 de 10 + pausa de 2 s com o cotovelo a 90°
+  N5  Unilateral: uma mão só sob a coxa, perna empurrando 5 de 10
+      — por lado
+
+6B  PEGADA + PESCOÇO  (longevidade e estética)
+  Parte 1 — Prancha nas pontas dos dedos (preensão e antebraço)
+    N1  Prancha alta de joelhos, apoiado na ponta dos 5 dedos (20–45 s)
+    N2  Prancha alta completa nas pontas dos dedos           (20–45 s)
+    N3  Flexão de joelhos nas pontas dos dedos               (8–20)
+    N4  Flexão nas pontas dos dedos                          (8–20)
+    Se doer a articulação dos dedos, use a prancha sobre os punhos
+    fechados.
+  Parte 2 — Pescoço isométrico (a mão é a resistência)
+    Frente (mão na testa), trás (mãos atrás da cabeça), lado direito,
+    lado esquerdo: 10 s cada. A cabeça NÃO se move. Respire normal.
+    N1  Força 5 de 10   N2  Força 6 de 10   N3  Força 7 de 10
+    Sobe de nível a cada ~10 sessões B sem desconforto.
+    Dor no pescoço ou hérnia cervical → pule esta parte.
+  Faça Parte 1 e Parte 2 alternadas como um par (2 séries cada).
+
+6C  ROSCA MARTELO COM A PERNA  (braquial e braquiorradial)
+  Igual à 6A, mas com as mãos uma de cada lado da coxa, dedos por
+  baixo, polegares para cima (pegada neutra). Deixa o braço mais
+  "grosso" visto de frente.
+  Mesma escada da 6A (N1–N5), com nível próprio.
+
+---------------------------------------------------------------------
+SLOT 7 — CORE
+---------------------------------------------------------------------
+
+7A  ANTI-EXTENSÃO
+  N1  Dead bug: deitado de costas, braços para o teto, quadril e
+      joelhos a 90°. Lombar COLADA no chão. Estenda braço e perna
+      opostos em 3 s e volte; alterne.              (8–15 por lado)
+  N2  Dead bug com a perna estendida até 5 cm do chão (8–15 por lado)
+  N3  Canoa grupada (hollow de joelhos dobrados)    (20–45 s)
+  N4  Canoa completa: braços acima da cabeça, pernas estendidas a
+      ~15 cm do chão, lombar colada                  (20–45 s)
+  N5  Canoa com balanço (hollow rocks)               (10–25)
+
+7B  PRANCHA LATERAL
+  N1  De joelhos                                     (20–45 s)
+  N2  Completa                                       (20–45 s)
+  N3  Com elevação de quadril (desce até quase tocar, sobe)
+                                                     (8–20 por lado)
+  N4  Estrela: perna de cima elevada (glúteo médio)  (20–45 s)
+  N5  Estrela + elevação de quadril                  (8–20 por lado)
+
+7C  TANQUINHO
+  N1  Abdominal curto: enrole a coluna, 2 s de contração   (8–20)
+  N2  Abdominal reverso: joelhos ao peito e o quadril SAI do chão,
+      enrolando a lombar; desça em 3 s                    (8–20)
+  N3  Elevação de pernas estendidas deitado, lombar colada (8–20)
+  N4  Canivete (V-up)                                     (8–20)
+  N5  L-sit grupado no chão: sentado, mãos (ou punhos) no chão ao
+      lado do quadril; empurre o chão e tire quadril e pés do chão,
+      joelhos ao peito (treina também dorsal e tríceps)    (10–30 s)
+
+Regra das faixas: em reps, sobe ao atingir o topo da faixa em todas
+as séries; em tempo (s), sobe ao segurar o topo da faixa em todas.
+
+---------------------------------------------------------------------
+SLOT 8 — PANTURRILHA E TIBIAL
+---------------------------------------------------------------------
+
+8A / 8C  PANTURRILHA INCLINADA NA PAREDE  (gastrocnêmio alongado)
+  Como: mãos na parede, corpo reto inclinado à frente, pés afastados
+  da parede, joelhos ESTENDIDOS. Com o corpo inclinado o tornozelo
+  começa dobrado, ou seja, panturrilha alongada. Suba na ponta do pé
+  o máximo, 1 s no topo, desça em 2 s, segure 2 s embaixo com o
+  calcanhar no chão (alongado, sem relaxar).
+  N1  Bilateral                                      (10–25)
+  N2  Unilateral (o outro pé apoiado atrás do tornozelo) — por lado
+  N3  Unilateral + pausa de 3 s embaixo — por lado
+  N4  Unilateral + 1,5 rep — por lado
+  8C usa o mesmo nível do 8A.
+
+8B  SÓLEO + TIBIAL  (alternados como um par)
+  Parte 1 — Panturrilha de joelho dobrado (sóleo): mão na parede,
+  joelho dobrado ~30–45° e mantido assim; suba e desça na ponta do
+  pé com pausa de 2 s embaixo.
+    N1  Bilateral  N2  Unilateral  N3  Unilateral + pausa de 3 s
+                                     (10–25, por lado em N2–N3)
+  Parte 2 — Tibial na parede (canela, joelho e prevenção de quedas):
+  costas apoiadas na parede, pernas retas, calcanhares afastados
+  dela. Levante as pontas dos pés o máximo e desça devagar.
+    N1  Calcanhares a 1 pé   N2  A 2 pés   N3  A 3 pés     (15–30)
+
+8C = panturrilha inclinada (nível do 8A) + tibial (nível do 8B),
+alternados, 2 séries cada.
+
+
+=====================================================================
+6. SUBIR DE NÍVEL — A ESCADA
+=====================================================================
+PRIMEIRA VEZ
+  Escolha o nível em que você faz 12–15 reps com técnica perfeita.
+
+REGRA PRINCIPAL (dupla progressão)
+  1. Dentro do nível, tente fazer mais reps a cada sessão.
+  2. Atingiu o topo da faixa (ex.: 20) em TODAS as séries, com técnica
+     limpa → na próxima vez, suba 1 nível.
+
+O NÍVEL NOVO FICOU DIFÍCIL DEMAIS (menos que o mínimo da faixa)?
+  Faça a SÉRIE MECÂNICA: o máximo de reps no nível novo e, sem
+  descansar, complete a série no nível anterior até sobrar 1 rep.
+  Repita assim até conseguir o mínimo da faixa limpo no nível novo.
+
+CHEGOU NO ÚLTIMO NÍVEL? Use os intensificadores, nesta ordem:
+  1. Pausa de 3 s no ponto alongado (embaixo)
+  2. Descida de 5 s
+  3. 1,5 rep: desce tudo, sobe até a metade, desce de novo, sobe tudo
+     = 1 rep (dobra o tempo na parte alongada)
+  4. Faixa estendida até 25–30 reps
+
+PROTEÇÃO
+  - Dor articular acima de 3 de 10 → desça 1 nível nesse exercício.
+  - Técnica quebrou → a rep não conta.
+  - Nunca suba 2 níveis de uma vez.
+
+
+=====================================================================
+7. FAÍSCA  (condicionamento, 3–4 min, no fim do bloco 4)
+=====================================================================
+A — SPRINT  (VO2máx com poucos sprints)
+  2 x 20 s no MÁXIMO absoluto: joelho alto o mais rápido possível,
+  burpees rápidos ou subir escada correndo. 90–120 s de marcha leve
+  entre os dois. Esforço 9–10 de 10.
+
+B — SALTOS  (potência e ossos)
+  3 rodadas: 5 saltos verticais máximos + 5 saltos laterais sobre
+  uma linha imaginária. 30–45 s entre rodadas. Aterrisse macio, sem
+  barulho, joelhos alinhados com os pés.
+  Por quê: a potência cai mais rápido que a força com a idade
+  (Reid & Fielding 2012) e o impacto estimula o osso (Watson 2018).
+  Osteoporose avançada ou dor no joelho → troque por agachamentos
+  rápidos sem salto.
+
+C — 4 MINUTOS  (VO2máx, intervalo longo)
+  4 min contínuos a ~85–90% do esforço máximo: corrida no lugar,
+  joelho alto, polichinelo, boxe de sombra (troque a cada minuto).
+  Você só consegue falar 2–3 palavras.
+  Base: 1 intervalo de 4 min, 3 vezes por semana, aumentou o VO2máx
+  em ~10% (Tjønna 2013); protocolo 4x4 (Helgerud 2007).
+
+Na Fase 1, faça a Faísca a 6–7 de 10.
+
+
+=====================================================================
+8. SELO  (2 min, fecha a sessão)
+=====================================================================
+  1. Agachamento profundo segurado 30 s (calcanhares no chão; segure
+     na parede se precisar)
+  2. Alongamento do flexor do quadril na parede: ajoelhe de costas
+     para a parede, peito do pé de trás apoiado nela, outro pé à
+     frente; tronco ereto, aperte o glúteo — 30 s por lado
+  3. Equilíbrio numa perna 30 s por lado
+     (progressão: olhos fechados)
+  4. 1 vez: sente no chão de pernas cruzadas e levante sem usar mãos,
+     joelhos ou qualquer apoio
+
+
+=====================================================================
+9. VERSÕES DO DIA (todas contam e avançam a fila)
+=====================================================================
+  COMPLETA  (~30–35 min): tudo.
+  EXPRESSA  (~13 min):    aquecimento de 1 min + blocos 1 e 2 com
+                          2 séries + equilíbrio do Selo. Faísca
+                          opcional.
+  MÍNIMA    (~5 min):     1 série de cada exercício dos blocos 1 e 2,
+                          até a falha técnica. Primeira rep bem lenta
+                          como aquecimento.
+  NÃO TREINAR: febre, doença, dor aguda, noite sem dormir. Nada se
+  perde: amanhã você segue a fila.
+
+SINAIS DE EXCESSO (2 ou mais juntos por 3+ dias): sono pior, força
+caindo, dores articulares, irritação, frequência cardíaca de repouso
+5+ bpm acima do seu normal → faça 3–5 sessões na versão Expressa
+com RIR 3. Depois volte à Completa.
+
+
+=====================================================================
+10. FALTOU? REGRAS DE VOLTA
+=====================================================================
+  1 a 13 dias:   segue a fila, mesmos níveis. Nada muda.
+  14 a 30 dias:  1ª sessão de volta com 2 séries em tudo e RIR 3.
+                 Depois, normal.
+  Mais de 30:    desça 1 nível em todos os exercícios por 4 sessões
+                 e então volte ao seu nível. O retorno é muito mais
+                 rápido que o primeiro ganho.
+  Nunca faça 2 sessões no mesmo dia para "compensar".
+
+
+=====================================================================
+11. OPCIONAL — SE UM DIA TIVER ACESSO (o protocolo NÃO depende disso)
+=====================================================================
+  Mesa firme   → remada invertida embaixo dela no lugar da 2B
+  Degrau       → panturrilha com o calcanhar abaixo do degrau (8A)
+  Barra fixa   → barra no lugar da 2A
+
+
+=====================================================================
+12. VOLUME SEMANAL ESTIMADO  (Fase 2)
+=====================================================================
+Séries efetivas por semana (exercício direto = 1; indireto = 0,5).
+Pesquisas de hipertrofia costumam usar ~10–20 por músculo.
+
+  Músculo                  7 sessões/sem    5 sessões/sem
+  Quadríceps                    ~21              ~15
+  Posterior de coxa             ~17              ~12
+  Glúteos                       ~20+             ~15
+  Peito                         ~11              ~8
+  Dorsal                        ~14–17           ~10–12
+  Costas altas / delt. post.    ~18              ~13
+  Deltoide lateral              ~13              ~9
+  Tríceps                       ~14              ~10
+  Bíceps                        ~13              ~9
+  Panturrilha                   ~14              ~10
+  Abdômen / core                ~14              ~10
+
+Mesmo com faltas, o volume continua na faixa produtiva.
+
+
+=====================================================================
+13. FORA DO TREINO  (a outra metade do resultado)
+=====================================================================
+MOVIMENTO DIÁRIO
+  - Passos: o risco de morte cai até ~6–8 mil/dia (60 anos ou mais)
+    e ~8–10 mil/dia (menos de 60) (Paluch 2022).
+  - 3–4 "rajadas" de ~1 min de esforço vigoroso no dia: subir escada
+    rápido, caminhar muito rápido (Stamatakis 2022).
+  - OMS: 150–300 min/semana de aeróbio moderado (ou 75–150 de
+    vigoroso) + força em 2 dias ou mais (Bull 2020). Passos + Faísca
+    cobrem boa parte; ideal somar 2–3 caminhadas rápidas de 30–45 min
+    por semana.
+
+PROTEÍNA
+  - ~1,6 g por kg por dia (o ganho para de subir por volta disso;
+    margem até 2,2 g/kg) (Morton 2018).
+  - Dividida em 3–5 refeições de ~0,4 g/kg (Schoenfeld & Aragon 2018).
+  - Exemplo, 75 kg: 120–165 g/dia, ~30 g por refeição.
+
+"ESCULPIDO A LASER" = MÚSCULO + GORDURA BAIXA
+  - O desenho do músculo só aparece com pouca gordura.
+  - Para secar sem perder músculo: déficit que tire 0,5–1% do peso
+    por semana (Helms 2014).
+  - Para ganhar: superávit pequeno (~200–300 kcal/dia).
+  - Medida simples: cintura MENOR que metade da altura (Ashwell 2012).
+
+CREATINA (opcional)
+  - Creatina monoidratada 3–5 g/dia, todos os dias. É o suplemento
+    mais estudado e seguro para força e músculo (Kreider 2017); em
+    pessoas mais velhas, junto do treino, dá pequeno ganho extra de
+    força (Forbes & Candow 2024).
+
+SONO
+  - 7 h ou mais por noite para adultos (Watson 2015).
+
+
+=====================================================================
+14. PAINEL DE LONGEVIDADE  (teste a cada 4 semanas e anote)
+=====================================================================
+  1. FLEXÕES máximas seguidas, técnica perfeita.
+     Referência: mais de 40 associou-se a risco cardiovascular muito
+     menor em homens ativos (Yang 2019).
+  2. SENTAR-LEVANTAR (nota 0 a 10): sente no chão de pernas cruzadas
+     e levante. Comece com 5 pontos para sentar e 5 para levantar.
+     Tire 1 ponto por apoio usado (mão, joelho, antebraço, lateral da
+     perna) e 0,5 por desequilíbrio. Meta: 10 (Brito 2012).
+  3. EQUILÍBRIO numa perna, olhos abertos: mínimo 10 s
+     (Araujo 2022). Meta própria do protocolo: 30 s de olhos fechados.
+  4. CINTURA ÷ ALTURA: meta menor que 0,5.
+  5. FREQUÊNCIA CARDÍACA DE REPOUSO ao acordar: tendência de queda =
+     condicionamento melhorando.
+  6. (A cada 3 meses, opcional) TESTE DE COOPER: percorra a maior
+     distância possível em 12 min correndo/caminhando.
+     VO2máx estimado = (metros − 504,9) ÷ 44,73.
+
+
+=====================================================================
+15. SEGURANÇA
+=====================================================================
+  - Doença cardíaca, pressão alta não controlada, diabetes com
+    complicações, dor no peito, desmaios, cirurgia recente ou
+    gravidez → libere com seu médico antes (principalmente Faísca e
+    parada de mão).
+  - Dor muscular tardia nos primeiros dias é normal. Dor articular
+    aguda não é.
+  - Solte o ar no esforço. Não prenda a respiração nas isometrias.
+
+
+=====================================================================
+16. FICHA DE REGISTRO  (copie num caderno ou no celular)
+=====================================================================
+Data  | Sessão | Versão | Exercício | Nível | S1 | S2 | S3 | Obs
+------+--------+--------+-----------+-------+----+----+----+-----
+      |        |        |           |       |    |    |    |
+      |        |        |           |       |    |    |    |
+
+
+=====================================================================
+17. REFERÊNCIAS  (o que cada uma sustenta)
+=====================================================================
+Hipertrofia e programação
+ - Kikuchi N, Nakazato K. J Exerc Sci Fit 2017;15(1):37–42.
+   Flexão ≈ supino a 40% de 1RM para hipertrofia.
+ - Schoenfeld BJ et al. J Strength Cond Res 2017;31(12):3508–23.
+   Cargas leves e pesadas: hipertrofia semelhante perto da falha.
+ - Robinson ZP et al. Sports Med 2024;54(9):2209–31.
+   Proximidade da falha × hipertrofia (dose-resposta).
+ - Refalo MC et al. J Sports Sci 2024;42(1):85–101.
+   Falha vs. reps sobrando: hipertrofia semelhante.
+ - Pelland JC et al. Pré-print SportRxiv 2024 (publicado em 2025).
+   Volume semanal e frequência × hipertrofia e força.
+ - Singer A et al. Front Sports Act Living 2024;6:1429789.
+   Intervalo de descanso × hipertrofia.
+ - Schoenfeld BJ, Ogborn D, Krieger JW. Sports Med 2015;45(4):577–85.
+   Duração da repetição de 0,5 a 8 s: hipertrofia semelhante.
+ - Pedrosa GF et al. Eur J Sport Sci 2022;22(8):1250–60.
+ - Maeo S et al. Med Sci Sports Exerc 2021 (posterior de coxa).
+ - Maeo S et al. Eur J Sport Sci 2023 (tríceps acima da cabeça).
+ - Kassiano W et al. J Strength Cond Res 2023 (panturrilha).
+ - Wolf M et al. 2023 (meta-análise amplitude parcial vs. total) e
+   Wolf M et al. 2025 (parciais alongadas em treinados; PMC11829627).
+ - Oranchuk DJ et al. Scand J Med Sci Sports 2019;29:484–503.
+   Isometria: mais hipertrofia em comprimento muscular longo.
+ - Dorgo S et al. J Strength Cond Res 2009. Resistência manual.
+ - Ogasawara R et al. Eur J Appl Physiol 2013;113(4):975–85.
+   Pausas de 3 semanas: hipertrofia igual ao treino contínuo.
+
+Longevidade e saúde
+ - Momma H et al. Br J Sports Med 2022;56(13):755–63.
+ - Mandsager K et al. JAMA Netw Open 2018;1(6):e183605.
+ - Stamatakis E et al. Nat Med 2022;28:2521–29.
+ - Paluch AE et al. Lancet Public Health 2022;7(3):e219–28.
+ - Vollaard NBJ et al. Med Sci Sports Exerc 2017;49(6):1147–56.
+ - Tjønna AE et al. PLoS One 2013. Helgerud J et al. Med Sci Sports
+   Exerc 2007;39(4):665–71.
+ - Araujo CGS et al. Br J Sports Med 2022 (equilíbrio de 10 s).
+ - Brito LBB et al. Eur J Prev Cardiol 2014;21(7):892–8 (online 2012).
+ - Yang J et al. JAMA Netw Open 2019;2(2):e188341 (flexões).
+ - Leong DP et al. Lancet 2015;386(9990):266–73 (preensão).
+ - Sherrington C et al. Cochrane 2019, CD012424 (quedas).
+ - Reid KF, Fielding RA. Exerc Sport Sci Rev 2012;40(1):4–12.
+ - Watson SL et al. J Bone Miner Res 2018;33(2):211–20 (LIFTMOR).
+ - Bull FC et al. Br J Sports Med 2020;54(24):1451–62 (OMS).
+ - Ashwell M et al. Obes Rev 2012;13(3):275–86 (cintura/altura).
+ - Watson NF et al. Sleep 2015;38(6):843–4 (sono).
+
+Nutrição
+ - Morton RW et al. Br J Sports Med 2018;52:376–84.
+ - Schoenfeld BJ, Aragon AA. J Int Soc Sports Nutr 2018;15:10.
+ - Helms ER, Aragon AA, Fitschen PJ. J Int Soc Sports Nutr 2014;11:20.
+ - Kreider RB et al. J Int Soc Sports Nutr 2017;14:18.
+ - Forbes SC, Candow DG. Transl Exerc Biomed 2024 (creatina, idosos).
+
+=====================================================================
+                         FIM — PROTOCOLO LASER
+=====================================================================

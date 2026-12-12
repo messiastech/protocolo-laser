@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Protocolo LASER — treino diário de peso corporal</title>
+  <meta name="description" content="Treino diário de corpo inteiro só com peso corporal, chão e parede. Fisiculturismo natural, estética e longevidade, com base em evidência. Funciona offline.">
+  <meta name="theme-color" content="#0a0c10">
+  <meta name="color-scheme" content="dark light">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="LASER">
+  <meta property="og:title" content="Protocolo LASER">
+  <meta property="og:description" content="Treino diário de peso corporal para físico e longevidade. Faltas não quebram nada.">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    try { var t = (JSON.parse(localStorage.getItem("laser.v1") || "{}").ajustes || {}).tema; if (t) document.documentElement.dataset.tema = t; } catch (e) {}
+  </script>
+  <script src="js/data.js" defer></script>
+  <script src="js/logic.js" defer></script>
+  <script src="js/figures.js" defer></script>
+  <script src="js/fx.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="sr" href="#app">Pular para o conteúdo</a>
+  <header class="topo">
+    <a class="marca" href="#/hoje" aria-label="Protocolo LASER — início">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0a0c10"/><path d="M14 50 L50 14" stroke="#ff2d55" stroke-width="5" stroke-linecap="round"/><path d="M14 50 L50 14" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><circle cx="50" cy="14" r="5" fill="#2de2e6"/></svg>
+      LASER
+    </a>
+    <span class="esp"></span>
+    <button class="btn pri btn-instalar" id="btnInstalar" hidden>Instalar</button>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <noscript><p>O Protocolo LASER precisa de JavaScript ativado.</p></noscript>
+  </main>
+
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="#/hoje" data-rota="hoje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Hoje</a>
+    <a href="#/niveis" data-rota="niveis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4v-5H4zM10 20h4V10h-4zM16 20h4V4h-4z"/></svg>Níveis</a>
+    <a href="#/painel" data-rota="painel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Painel</a>
+    <a href="#/guia" data-rota="guia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7M8 11h7"/></svg>Guia</a>
+    <a href="#/ajustes" data-rota="ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Ajustes</a>
+  </nav>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dlg"></dialog>
+</body>
+</html>

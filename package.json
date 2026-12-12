@@ -1,0 +1,12 @@
+{
+  "name": "protocolo-laser",
+  "version": "1.0.0",
+  "description": "Treino diário de peso corporal para físico e longevidade — PWA offline.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/logic.test.js",
+    "icons": "node tools/make-icons.mjs",
+    "start": "python -m http.server 8765"
+  },
+  "license": "MIT"
+}

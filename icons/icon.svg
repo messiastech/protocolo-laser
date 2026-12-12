@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><radialGradient id="g" cx=".85" cy=".15" r=".75"><stop offset="0" stop-color="#ff2d55" stop-opacity=".35"/><stop offset="1" stop-color="#ff2d55" stop-opacity="0"/></radialGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>
+<rect width="64" height="64" rx="14" fill="#0a0c10"/><rect width="64" height="64" rx="14" fill="url(#g)"/>
+<path d="M14 50 50 14" stroke="#ff2d55" stroke-width="7" stroke-linecap="round" filter="url(#b)"/>
+<path d="M14 50 50 14" stroke="#ff2d55" stroke-width="4" stroke-linecap="round"/>
+<path d="M14 50 50 14" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="50" cy="14" r="8" fill="#2de2e6" opacity=".35" filter="url(#b)"/><circle cx="50" cy="14" r="4.5" fill="#2de2e6"/>
+</svg>

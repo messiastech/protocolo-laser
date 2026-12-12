@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LASER — conferência das figuras</title>
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  body { padding: 12px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--min, 170px), 1fr)); gap: 10px; }
+  .item { background: var(--card); border: 1px solid var(--linha); border-radius: 12px; padding: 6px; }
+  .item h3 { font-size: .75rem; margin: 4px; color: var(--txt2); }
+  .item .fig { aspect-ratio: 260 / 170; }
+  .poses { display: grid; grid-template-columns: 1fr 1fr; }
+</style>
+</head>
+<body>
+<h1>Figuras: pose A | pose B | animada</h1>
+<p class="mini-txt">Use ?grande para ver só as poses A e B ampliadas.</p><div class="grade" id="g"></div>
+<script src="../js/figures.js"></script>
+<script>
+  const F = window.LASER_FIG, g = document.getElementById("g"), grande = location.search.includes("grande");
+  if (grande) document.body.style.setProperty("--min", "340px");
+  Object.keys(F.ANIM).forEach((k) => {
+    const it = document.createElement("div"); it.className = "item";
+    it.innerHTML = `<h3>${k} · ${F.ANIM[k].seq}</h3><div class="poses"><div class="fig" data-p="a"></div><div class="fig" data-p="b"></div></div><div class="fig"></div>`;
+    g.appendChild(it);
+    const [fa, fb, an] = it.querySelectorAll(".fig");
+    const f1 = F.montar(fa, k); F.parar(fa); f1.desenhar(f1.pa);
+    const f2 = F.montar(fb, k); F.parar(fb); f2.desenhar(f2.pb);
+    if (grande) an.remove(); else F.montar(an, k);
+  });
+</script>
+</body>
+</html>
