@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const L = window.LASER, P = window.PROTOCOLO, FIG = window.LASER_FIG, FX = window.LASER_FX;
-  const CHAVE = "laser.v1", VERSAO_APP = "1.0.0";
+  const CHAVE = "laser.v1", VERSAO_APP = "1.0.1";
   const ORDEM_SLOTS = ["Joelho", "Puxar", "Empurrar", "Quadril", "Ombros", "Braços", "Core", "Panturrilha"];
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -729,7 +729,7 @@
       <button class="btn sec" data-acao="imprimir">Imprimir / salvar PDF</button></section>
       ${sec("comece", "Comece aqui", `<ol class="passos-guia">
         <li><b>Toque na versão do dia</b> em Hoje: Completa (~30–35 min), Expressa (~13 min) ou Mínima (~5 min). A fila A → B → C escolhe a sessão sozinha.</li>
-        <li><b>Em cada série</b>, o boneco mostra o movimento no ritmo certo. Faça as repetições parando com 1–2 sobrando, registre o número e toque em <i>Série feita</i>. O descanso começa sozinho e a voz avisa o próximo exercício.</li>
+        <li><b>Em cada série</b>, o boneco mostra o movimento no ritmo certo. Faça as repetições parando com as que o app indica sobrando (2–3 na Fase 1, 1–2 na Fase 2), registre o número e toque em <i>Série feita</i>. O descanso começa sozinho e a voz avisa o próximo exercício.</li>
         <li><b>No fim, toque em Concluir.</b> O app sobe seus níveis quando você bate o topo da faixa em todas as séries.</li>
         <li><b>Faltou?</b> Abra e treine a próxima da fila. Nada se perde.</li>
         <li><b>A cada 4 semanas</b>, registre os testes no Painel.</li></ol>`, true)}

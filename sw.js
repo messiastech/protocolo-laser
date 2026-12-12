@@ -1,6 +1,6 @@
 /* Service worker do Protocolo LASER: cache-first, funciona 100% offline.
    Ao publicar mudanças, aumente VERSAO para os aparelhos baixarem a nova versão. */
-const VERSAO = "laser-v1.0.0";
+const VERSAO = "laser-v1.0.1";
 const ARQUIVOS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
   "js/data.js", "js/logic.js", "js/figures.js", "js/fx.js", "js/app.js",
